@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Slice of Joy Pizza Co.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13j26NkD8M7kPkdBw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="hero">
+    <nav class="navbar">
+      <div class="logo">Slice of Joy</div>
+      <ul class="nav-links">
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#about">Our Story</a></li>
+        <li><a href="#specials">Specials</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="btn btn-primary" id="order-now">Order Now</button>
+    </nav>
+    <div class="hero-content">
+      <h1>Handcrafted Pizzas Fired to Perfection</h1>
+      <p>Authentic Neapolitan dough, seasonal toppings, and that wood-fired magic—served with a smile.</p>
+      <div class="hero-actions">
+        <button class="btn btn-primary">View Menu</button>
+        <button class="btn btn-secondary">Book a Table</button>
+      </div>
+    </div>
+    <div class="hero-image"></div>
+  </header>
+
+  <main>
+    <section class="section highlights" id="menu">
+      <h2>Our Pizza Philosophy</h2>
+      <div class="highlight-grid">
+        <article>
+          <i class="fa-solid fa-fire-flame-curved"></i>
+          <h3>Wood-Fired Flavor</h3>
+          <p>Our oven blazes at 900°F, creating blistered crusts with that irresistible smoky char.</p>
+        </article>
+        <article>
+          <i class="fa-solid fa-seedling"></i>
+          <h3>Farm Fresh</h3>
+          <p>We partner with local farms to bring the freshest produce and artisan cheeses to your plate.</p>
+        </article>
+        <article>
+          <i class="fa-solid fa-bread-slice"></i>
+          <h3>Slow Fermented Dough</h3>
+          <p>72-hour cold fermentation yields a crust that's both airy and satisfying.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section featured" id="specials">
+      <div class="section-header">
+        <h2>Seasonal Specials</h2>
+        <p>Curated by Chef Lucia to capture the flavors of the season.</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1548369915-75c1c7205a14?auto=format&fit=crop&w=800&q=80"
+            alt="Truffle mushroom pizza" loading="lazy" />
+          <div class="card-body">
+            <h3>Black Truffle & Wild Mushroom</h3>
+            <p>Garlic cream base, shiitake, oyster, and cremini mushrooms, finished with truffle oil.</p>
+            <span class="price">$22</span>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1603079846073-0e98c5f79aa1?auto=format&fit=crop&w=800&q=80"
+            alt="Heirloom tomato and burrata pizza" loading="lazy" />
+          <div class="card-body">
+            <h3>Heirloom Tomato Burrata</h3>
+            <p>Heritage tomatoes, fresh burrata, basil pesto, balsamic glaze, and sea salt flakes.</p>
+            <span class="price">$19</span>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80"
+            alt="Spicy soppressata pizza" loading="lazy" />
+          <div class="card-body">
+            <h3>Spicy Soppressata Honey</h3>
+            <p>San Marzano sauce, Calabrian chiles, soppressata, whipped ricotta, and hot honey drizzle.</p>
+            <span class="price">$18</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section split" id="about">
+      <div class="split-image">
+        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80"
+          alt="Chef preparing pizza" loading="lazy" />
+      </div>
+      <div class="split-content">
+        <h2>From Napoli With Love</h2>
+        <p>Slice of Joy Pizza Co. began as a humble food truck operated by Lucia and Marco, two chefs trained in the heart
+          of Naples. Years later, we've grown into a bustling neighborhood osteria where every pie celebrates the
+          traditions of Italy. Our ingredients are sourced from sustainable farms, and every pizza is a love letter
+          crafted by hand—from the first knead to the final slice.</p>
+        <div class="feature-list">
+          <span><i class="fa-solid fa-leaf"></i> Vegetarian & vegan friendly</span>
+          <span><i class="fa-solid fa-truck"></i> Fast local delivery</span>
+          <span><i class="fa-solid fa-champagne-glasses"></i> Perfect for events</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section testimonials" id="testimonials">
+      <h2>What Our Guests Are Saying</h2>
+      <div class="slider" aria-live="polite">
+        <button class="slider-control prev" aria-label="Previous review">
+          <i class="fa-solid fa-arrow-left"></i>
+        </button>
+        <div class="slider-track">
+          <article class="testimonial active">
+            <p>“The crust is perfection—chewy, airy, with just enough char. Best pizza night in town.”</p>
+            <h3>— Daniel R.</h3>
+          </article>
+          <article class="testimonial">
+            <p>“Their seasonal pies are out of this world. The burrata special is my go-to treat.”</p>
+            <h3>— Priya K.</h3>
+          </article>
+          <article class="testimonial">
+            <p>“Friendly staff, cozy vibes, and pizza that rivals what I had in Naples.”</p>
+            <h3>— Maria L.</h3>
+          </article>
+        </div>
+        <button class="slider-control next" aria-label="Next review">
+          <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+    </section>
+
+    <section class="section newsletter" id="contact">
+      <div class="newsletter-content">
+        <h2>Let’s Keep in Touch</h2>
+        <p>Get early access to chef’s specials, workshops, secret tasting menus, and more.</p>
+        <form class="newsletter-form" novalidate>
+          <label for="email" class="sr-only">Email address</label>
+          <input type="email" id="email" name="email" placeholder="your@email.com" required />
+          <button type="submit" class="btn btn-primary">Sign Me Up</button>
+        </form>
+        <p class="form-message" role="status" aria-live="polite"></p>
+      </div>
+      <div class="newsletter-image">
+        <img src="https://images.unsplash.com/photo-1528137871618-79d2761e3fd5?auto=format&fit=crop&w=900&q=80"
+          alt="Pizza party" loading="lazy" />
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <div class="logo">Slice of Joy</div>
+        <p>Crafting artisanal pies with a modern twist since 2012.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <div>
+          <h4>Visit Us</h4>
+          <p>2105 Hearth Street<br />Portland, OR 97209</p>
+        </div>
+        <div>
+          <h4>Hours</h4>
+          <p>Mon–Thu: 4pm – 10pm<br />Fri–Sun: 12pm – 11pm</p>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <p>(503) 555-0123<br />hello@sliceofjoy.com</p>
+        </div>
+      </div>
+    </div>
+    <p class="footer-bottom">© <span id="year"></span> Slice of Joy Pizza Co. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
