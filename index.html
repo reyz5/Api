@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Papa's Pizzeria - Authentic Italian Pizza</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">🍕 Papa's Pizzeria</div>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#" class="cart-btn" id="cartBtn">
+                        🛒 Cart (<span id="cartCount">0</span>)
+                    </a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Welcome to Papa's Pizzeria</h1>
+            <p class="hero-subtitle">Authentic Italian Pizza Made with Love</p>
+            <a href="#menu" class="btn btn-primary">Order Now</a>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <h2 class="section-title">Our Menu</h2>
+            <p class="section-subtitle">Choose from our delicious selection of pizzas</p>
+
+            <div class="menu-grid">
+                <!-- Margherita -->
+                <div class="menu-item" data-pizza="margherita">
+                    <div class="menu-item-image">
+                        <div class="pizza-img margherita-img"></div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Margherita</h3>
+                        <p>Classic tomato sauce, fresh mozzarella, and basil</p>
+                        <div class="price">$12.99</div>
+                        <button class="btn btn-secondary add-to-cart" data-name="Margherita" data-price="12.99">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Pepperoni -->
+                <div class="menu-item" data-pizza="pepperoni">
+                    <div class="menu-item-image">
+                        <div class="pizza-img pepperoni-img"></div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Pepperoni</h3>
+                        <p>Tomato sauce, mozzarella, and spicy pepperoni</p>
+                        <div class="price">$14.99</div>
+                        <button class="btn btn-secondary add-to-cart" data-name="Pepperoni" data-price="14.99">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Quattro Formaggi -->
+                <div class="menu-item" data-pizza="quattro">
+                    <div class="menu-item-image">
+                        <div class="pizza-img quattro-img"></div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Quattro Formaggi</h3>
+                        <p>Mozzarella, gorgonzola, parmesan, and fontina</p>
+                        <div class="price">$16.99</div>
+                        <button class="btn btn-secondary add-to-cart" data-name="Quattro Formaggi" data-price="16.99">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Vegetariana -->
+                <div class="menu-item" data-pizza="vegetariana">
+                    <div class="menu-item-image">
+                        <div class="pizza-img vegetariana-img"></div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Vegetariana</h3>
+                        <p>Tomato sauce, mozzarella, peppers, mushrooms, olives</p>
+                        <div class="price">$13.99</div>
+                        <button class="btn btn-secondary add-to-cart" data-name="Vegetariana" data-price="13.99">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Diavola -->
+                <div class="menu-item" data-pizza="diavola">
+                    <div class="menu-item-image">
+                        <div class="pizza-img diavola-img"></div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Diavola</h3>
+                        <p>Tomato sauce, mozzarella, spicy salami, chili flakes</p>
+                        <div class="price">$15.99</div>
+                        <button class="btn btn-secondary add-to-cart" data-name="Diavola" data-price="15.99">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Hawaiian -->
+                <div class="menu-item" data-pizza="hawaiian">
+                    <div class="menu-item-image">
+                        <div class="pizza-img hawaiian-img"></div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Hawaiian</h3>
+                        <p>Tomato sauce, mozzarella, ham, and pineapple</p>
+                        <div class="price">$14.99</div>
+                        <button class="btn btn-secondary add-to-cart" data-name="Hawaiian" data-price="14.99">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">About Us</h2>
+                    <p>Welcome to Papa's Pizzeria, where tradition meets taste! Since 1985, we've been serving authentic Italian pizza made with the finest ingredients imported directly from Italy.</p>
+                    <p>Our wood-fired oven, hand-tossed dough, and secret family recipes have made us a local favorite. Every pizza is crafted with passion and served with love.</p>
+                    <div class="features">
+                        <div class="feature">
+                            <span class="feature-icon">🔥</span>
+                            <div>
+                                <h4>Wood-Fired</h4>
+                                <p>Authentic brick oven</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">🌾</span>
+                            <div>
+                                <h4>Fresh Dough</h4>
+                                <p>Made daily from scratch</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">🇮🇹</span>
+                            <div>
+                                <h4>Italian Ingredients</h4>
+                                <p>Imported from Italy</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="chef-img"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <span class="info-icon">📍</span>
+                        <div>
+                            <h4>Address</h4>
+                            <p>123 Pizza Street, Little Italy<br>New York, NY 10013</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icon">📞</span>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>(555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icon">⏰</span>
+                        <div>
+                            <h4>Hours</h4>
+                            <p>Mon-Thu: 11am - 10pm<br>Fri-Sat: 11am - 12am<br>Sunday: 12pm - 9pm</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icon">📧</span>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@papaspizzeria.com</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                        <input type="tel" placeholder="Your Phone">
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">🍕 Papa's Pizzeria</div>
+                <p>&copy; 2024 Papa's Pizzeria. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#">Facebook</a>
+                    <a href="#">Instagram</a>
+                    <a href="#">Twitter</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Modal -->
+    <div id="cartModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Your Cart</h2>
+                <span class="close">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div id="cartItems"></div>
+                <div class="cart-total">
+                    <h3>Total: $<span id="cartTotal">0.00</span></h3>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" id="clearCart">Clear Cart</button>
+                <button class="btn btn-primary" id="checkout">Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
